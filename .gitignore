@@ -1,0 +1,14 @@
+/dentcheck/
+/bpf/
+/www/
+/output/
+/go.mod
+/go.sum
+
+# Build output
+**/output/
+*.o
+*.tmp.bpf.o
+
+# Generated kernel types
+**/vmlinux.h
